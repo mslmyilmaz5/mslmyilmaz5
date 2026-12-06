@@ -1,8 +1,6 @@
 # Müslim Yılmaz
 
-Software developer in İstanbul, working at MDP Group. I build small desktop tools — a notch that holds your latest files, a notes board you can cut apart, and a check on whether C and C++ stay inside a tight set of safety rules.
-
-Şu ara **Kiddo** üzerinde çalışıyorum: çocuklar için Türkçe sesli masallar.
+Software developer in Istanbul, working at MDP Group. I build things.
 
 <p>
   <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white" />
